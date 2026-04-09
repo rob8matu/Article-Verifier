@@ -1,0 +1,5 @@
+{
+  "name": "BiblioVerify AI",
+  "description": "Verify bibliographic correctness and analyze article content using Gemini AI with Google Search grounding.",
+  "requestFramePermissions": []
+}
